@@ -1,0 +1,115 @@
+/* FOOTER */
+footer {
+  background-color: var(--color-text-primary);
+  padding: 122px 0;
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 101px;
+}
+.foot .foot-left {
+  max-width: 274px;
+}
+.foot .foot-left h2 {
+  font-family: var(--font-rubric);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: -0.16px;
+  color: var(--color-white);
+}
+.foot .foot-left p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+  color: var(--color-white);
+  margin: 36px 0 44px 0;
+  opacity: 0.65;
+}
+.foot .foot-left .foot-icon {
+  display: flex;
+  gap: 23px;
+}
+
+.foot .foot-left .foot-icon a i {
+  color: var(--color-text-secondary);
+  display: inline-block;
+  font-size: 18px;
+}
+.foot .foot-left .foot-icon a i:hover {
+  color: var(--color-success-hover);
+}
+.foot .foot-right {
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.foot .foot-right .footer-col {
+  display: flex;
+  flex-direction: column;
+}
+.foot .foot-right .footer-col h4 {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+  color: var(--color-bg);
+  opacity: 0.65;
+  margin-bottom: 20px;
+}
+.foot .foot-right .footer-col a {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 40px;
+  letter-spacing: -0.2px;
+  color: var(--color-bg);
+}
+.foot .foot-right .footer-col a:hover {
+  text-decoration: none;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1000px) {
+  footer {
+    padding: 80px 0;
+  }
+  .foot {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  .foot .foot-left {
+    max-width: 100%;
+  }
+  .foot .foot-right {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    gap: 24px 40px;
+  }
+}
+
+/* ---------- Telefon ---------- */
+@media (max-width: 576px) {
+  footer {
+    padding: 56px 0;
+  }
+  .foot {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .foot .foot-left p {
+    margin: 20px 0 28px 0;
+  }
+  .foot .foot-right {
+    gap: 24px 28px;
+  }
+  .foot .foot-right .footer-col {
+    flex: 1 1 40%;
+  }
+}

@@ -1,0 +1,167 @@
+/* About */
+.about-header {
+  background-color: var(--color-white);
+}
+
+.about-hero {
+  padding: 50px 0;
+}
+.about-hero .story-tit {
+  display: flex;
+  justify-content: center;
+}
+.about-hero .story-img {
+  display: flex;
+  justify-content: space-between;
+}
+.about-hero .story-img img {
+  width: 100%;
+}
+.about-hero .story-tit .sect h2 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 65px;
+  letter-spacing: -2px;
+  text-align: center;
+  color: var(--color-text-primary);
+}
+
+.about-hero .story-tit .sect p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  text-align: center;
+  opacity: 0.7;
+  color: var(--color-text-primary);
+}
+.about-hero .story-des {
+  display: flex;
+  padding: 50px 0;
+  justify-content: space-between;
+}
+
+.about-hero .story-des .para {
+  display: flex;
+  flex-direction: column;
+  gap: 38.5px;
+}
+
+.about-hero .story-des h2 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  font-size: 48px;
+  line-height: 58px;
+  letter-spacing: -1.8px;
+  max-width: 451px;
+}
+.about-hero .story-des p {
+  font-family: var(--font-roboto);
+  color: var(--color-text-primary);
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  max-width: 451px;
+  opacity: 0.7;
+}
+/* SKILL */
+.high-skilled {
+  padding: 70px 0;
+  background-color: var(--color-background);
+}
+
+.high-skilled .coders .coders-image {
+  display: flex;
+  position: relative;
+}
+.high-skilled .coders .coders-image .coders-left {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  margin-right: 26px;
+  position: relative;
+  bottom: 42px;
+}
+.high-skilled .coders .coders-image .coders-right {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+.high-skilled .coders {
+  display: flex;
+  gap: 95px;
+  justify-content: space-between;
+}
+
+.high-skilled .coders .coders-title {
+  display: flex;
+  align-items: center;
+}
+
+.high-skilled .coders .coders-title .sect h2 {
+  font-weight: 700;
+  font-size: 48px;
+  font-family: var(--font-roboto);
+  color: var(--color-text-primary);
+  line-height: 58px;
+  letter-spacing: -1.8px;
+  max-width: 382px;
+  text-align: left;
+}
+.high-skilled .coders .coders-title .sect p {
+  font-family: var(--font-roboto);
+  color: var(--color-text-primary);
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  opacity: 0.7;
+  max-width: 495px;
+  text-align: left;
+}
+/* TEAM */
+.team-meet {
+  padding: 50px 0;
+}
+.team-meet .team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.team-meet .team-pers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 30px;
+}
+.team-meet .team-pers .team-card {
+  width: 267px;
+  padding: 60px 0 0 0;
+}
+.team-meet .team-pers::after {
+  content: "";
+  width: 267px;
+}
+.team-meet .team-pers .team-card h6 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 32px;
+  letter-spacing: -0.5px;
+  color: var(--color-text-primary);
+  margin: 31px 0 4px 0;
+}
+.team-meet .team-pers .team-card span {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  opacity: 0.7;
+}

@@ -1,0 +1,36 @@
+:root {
+  --font-rubric: "Rubik", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+  /* Brand Colors */
+  --color-primary: #f64b4b;
+  --color-secondary: #fb6d45;
+  --color-accent: #473bf0;
+
+  /* Status Colors */
+  --color-success: #68d585;
+  --color-success-hover: #56cd5d;
+  --color-success-light: #f0fbf3;
+  --color-info: #34b3f2;
+  --color-danger: #f64b4b;
+
+  /* Background Colors */
+  --color-background: #f4f7fa;
+  --color-surface-secondary: #e7e9ed;
+  --color-bg: #f0fbf3;
+  --color-text-primary: #161c2d;
+
+  /* Text Colors */
+
+  --color-text-secondary: #7d818d;
+
+  /* Border Colors */
+  --color-border: #d8d8d8;
+  --color-border-strong: #979797;
+
+  /* Neutral Colors */
+  --color-neutral: #707070;
+  --color-neutral-dark: #2d2d2d;
+  --color-neutral-darker: #19191b;
+  --color-black: #000000;
+  --color-white: #ffffff;
+}

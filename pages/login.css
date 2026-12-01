@@ -1,0 +1,15 @@
+.login {
+  width: 350px;
+  height: 373px;
+  border: 1px solid var(--color-surface-secondary);
+  box-shadow: 0px 34px 33px -23px var(--color-text-primary);
+  border-radius: 10px;
+}
+.signup .sign .sect h2 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 65px;
+  letter-spacing: -2px;
+  text-align: center;
+}

@@ -1,0 +1,92 @@
+.header {
+  background-color: var(--color-bg);
+}
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+}
+
+.nav-items {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.nav-logo h2 {
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--color-text-primary);
+  font-family: var(--font-rubric);
+  line-height: 100%;
+  letter-spacing: -0.16px;
+}
+.items .nav-items a {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 26px;
+  text-align: center;
+  color: var(--color-text-primary);
+  letter-spacing: -0.1px;
+}
+.items .nav-links a {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 26px;
+  text-align: center;
+  color: var(--color-text-primary);
+  letter-spacing: -0.1px;
+}
+.items .nav-items a:hover,
+.items .nav-items a:focus,
+.items .nav-links a:hover,
+.items .nav-links a:focus {
+  text-decoration: none;
+  color: var(--color-secondary, #f0544f);
+}
+.n-logo:hover {
+  text-decoration: none;
+}
+.items .nav-items a.active,
+.items .nav-links a.active {
+  color: var(--color-secondary, #f0544f);
+  text-decoration: none;
+}
+
+/* ---------- Tablet: header sığmır, sətirə düşür ---------- */
+@media (max-width: 1000px) {
+  .header-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 28px;
+    padding: 14px 0;
+  }
+
+  .nav-items,
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 24px;
+  }
+}
+
+/* ---------- Telefon ---------- */
+@media (max-width: 576px) {
+  .header-row {
+    gap: 8px 16px;
+  }
+  .nav-logo h2 {
+    font-size: 14px;
+  }
+  .items .nav-items a,
+  .items .nav-links a {
+    font-size: 14px;
+  }
+}
