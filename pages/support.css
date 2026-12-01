@@ -1,0 +1,169 @@
+/* Support */
+
+.support-head {
+  background-color: var(--color-white);
+}
+
+.support .sup-t {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px 0 39px 0;
+}
+.support .sup-t .sect h2 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  font-size: 60px;
+  line-height: 65px;
+  letter-spacing: -2px;
+  text-align: center;
+}
+.support .sup-t .sect p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  margin-top: 39px;
+  opacity: 0.7;
+}
+/* Support-l */
+
+.support-l {
+  padding-bottom: 120px;
+}
+
+.support-l .support-list .parap {
+  display: flex;
+  justify-content: space-between;
+}
+.support-l .support-list {
+  max-width: 854px;
+  margin: 0 auto;
+}
+.support-l .support-list .parap p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  margin-bottom: 39px 0;
+  opacity: 0.7;
+}
+/* License */
+
+.support-l .support-list .license {
+  padding-top: 43px;
+}
+
+.support-l .support-list .license h4 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  display: block;
+  padding-bottom: 20px;
+}
+.support-l .support-list .license p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  opacity: 0.7;
+}
+
+.support-list .security {
+  padding-top: 43px;
+}
+
+.support-list .security h4 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  padding-bottom: 20px;
+}
+
+.support-l .support-list .security p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  opacity: 0.7;
+}
+
+.support-list .security ul {
+  padding-left: 18px;
+}
+
+.support-list .security ul li {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  list-style-type: disc;
+  padding-bottom: 15px;
+}
+
+.support-list .security ul li span {
+  opacity: 0.7;
+}
+
+.support-list .embedded {
+  padding-top: 43px;
+}
+.support-list .embedded h4 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+}
+.support-list .embedded p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  opacity: 0.7;
+  padding: 20px 0;
+}
+
+.support-list .changes {
+  padding-top: 23px;
+}
+
+.support-list .changes h4 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  padding-bottom: 20px;
+}
+.support-list .changes p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: var(--color-text-primary);
+  opacity: 0.7;
+}
