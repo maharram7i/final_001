@@ -41,7 +41,6 @@
   bottom: 0;
   left: 0;
   width: 100%;
-  opacity: 0.03;
 }
 .hero-text {
   display: flex;
@@ -781,6 +780,14 @@
   .container {
     padding: 0 16px;
   }
+  .header-row {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+  .mobile-menu .nav-items,
+  .mobile-menu .nav-links {
+    flex-direction: column;
+  }
   .hero {
     padding: 30px 0;
   }
@@ -983,5 +990,17 @@
   .signup .sign .account {
     margin-top: 28px;
     text-align: center;
+  }
+}
+@media (min-width: 576.02px) {
+  .offcanvas.mobile-menu {
+    display: contents;
+    visibility: visible;
+  }
+  .offcanvas.mobile-menu > .offcanvas-header {
+    display: none;
+  }
+  .offcanvas.mobile-menu > .offcanvas-body {
+    display: contents;
   }
 }

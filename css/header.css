@@ -1,5 +1,8 @@
-.header {
+.bg-home {
   background-color: var(--color-bg);
+}
+.bg-page {
+  background-color: var(--color-white);
 }
 .header-row {
   display: flex;
@@ -88,5 +91,12 @@
   .items .nav-items a,
   .items .nav-links a {
     font-size: 14px;
+  }
+
+  .nav-items,
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0;
   }
 }

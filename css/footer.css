@@ -113,8 +113,10 @@ footer {
     flex: 1 1 40%;
   }
   .foot-left {
-    display: flex;
-    flex-direction: column;
+    display: none;
+  }
+  .foot {
+    justify-content: center;
     align-items: center;
   }
 }
