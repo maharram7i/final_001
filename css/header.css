@@ -52,18 +52,17 @@
 .items .nav-links a:hover,
 .items .nav-links a:focus {
   text-decoration: none;
-  color: var(--color-secondary, #f0544f);
+  color: var(--color-secondary);
 }
 .n-logo:hover {
   text-decoration: none;
 }
 .items .nav-items a.active,
 .items .nav-links a.active {
-  color: var(--color-secondary, #f0544f);
+  color: var(--color-secondary);
   text-decoration: none;
 }
 
-/* ---------- Tablet: header sığmır, sətirə düşür ---------- */
 @media (max-width: 1000px) {
   .header-row {
     flex-wrap: wrap;
